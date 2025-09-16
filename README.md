@@ -39,7 +39,7 @@ proxteai_takehome/
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/DanLennon/pt_th.git
    cd proxteai_takehome
    ```
 
